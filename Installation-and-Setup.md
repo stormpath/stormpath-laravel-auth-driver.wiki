@@ -24,3 +24,5 @@ Modify your new config, which can be found at `config/stormpath.php` and include
 
 #Step 4: Setting Driver
 The final step in using the auth driver is to change the default one to use Stormpath. Open the file `config/auth.php` and find the driver id. Set the driver to `stormpath` and now you will be using the Stormpath Authentication service for your application.  All current Auth facades work just like normal but now use Stormpath.
+
+For usage of the Auth facade in Laravel, please visit [http://laravel.com/docs/5.1/authentication](http://laravel.com/docs/5.1/authentication)
